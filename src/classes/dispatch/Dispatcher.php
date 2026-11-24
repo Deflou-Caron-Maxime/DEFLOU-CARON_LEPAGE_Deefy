@@ -39,7 +39,6 @@ class Dispatcher {
             <body>
                 <h1>Mini-Projet Deefy</h1>
                 <a href='?action=default'>Accueil</a>
-                <a href='?action=add-user'>Inscription</a>
                 <a href='?action=add-playlist'>Nouvelle playlist</a>
                 <a href='?action=show-playlist'>Voir vos playlists</a>
                 <a href='?action=playlist-session'>Voir la playlist courante</a>

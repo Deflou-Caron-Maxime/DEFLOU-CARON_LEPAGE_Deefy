@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Hôte : db
--- Généré le : mar. 17 nov. 2026 à 16:05
+-- Généré le : mer. 18 nov. 2026 à 13:55
 -- Version du serveur : 12.3.3-MariaDB-ubu2404
 -- Version de PHP : 8.3.33
 
@@ -51,20 +51,6 @@ CREATE TABLE `Playlist` (
   `nbpistes` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
 
---
--- Déchargement des données de la table `Playlist`
---
-
-INSERT INTO `Playlist` (`id`, `nom`, `duree`, `nbpistes`) VALUES
-(1, 'New', 0, 0),
-(2, 'New', 0, 0),
-(3, 'New', 0, 0),
-(4, 'New', 0, 0),
-(5, 'NouvellePlaylist', 0, 0),
-(6, 'P1', 0, 0),
-(7, 'La salle', 0, 0),
-(8, 'La salle', 0, 0);
-
 -- --------------------------------------------------------
 
 --
@@ -87,13 +73,6 @@ CREATE TABLE `PlaylistPodcast` (
   `numero` int(11) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
 
---
--- Déchargement des données de la table `PlaylistPodcast`
---
-
-INSERT INTO `PlaylistPodcast` (`id`, `numero`) VALUES
-(8, 1);
-
 -- --------------------------------------------------------
 
 --
@@ -109,13 +88,6 @@ CREATE TABLE `Podcasttrack` (
   `titre` varchar(50) NOT NULL,
   `chemin` varchar(50) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_general_ci;
-
---
--- Déchargement des données de la table `Podcasttrack`
---
-
-INSERT INTO `Podcasttrack` (`numero`, `auteur`, `datePodcasttrack`, `genre`, `duree`, `titre`, `chemin`) VALUES
-(1, 'Katty Perry', '2026-11-17', '', 0, 'I kissed a girl', 'I/kissed/a/girl');
 
 --
 -- Index pour les tables déchargées

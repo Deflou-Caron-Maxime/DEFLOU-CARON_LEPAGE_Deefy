@@ -22,10 +22,9 @@ class AfficherPlaylistAction extends Action{
         }
 
         if(empty($listePlaylistBD)){
-            $html = '<p>Pas de playlist enregistré</p>';
-        }
-
-        $html = '<p>Cliquer sur une playlist remplacera votre playlist courante.<p>
+            $html = '<p>Vous n\'avez pas encore de playlist, créez en une !</p>';
+        } else {
+            $html = '<p>Cliquer sur une playlist remplacera votre playlist courante.<p>
                  <p>Vos playlists : </p>'; 
         foreach($listePlaylistBD as $playlist){
             $nom = $playlist->__get('nom');
@@ -34,6 +33,9 @@ class AfficherPlaylistAction extends Action{
             $html .= "<div class='liste-playliste'>";
             $html .= "<a href='?action=afficher-detail&id={$id}'>{$nom}</a><br>";
         }
+        }
+
+        
         return $html;
     } 
 }

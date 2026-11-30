@@ -16,11 +16,12 @@ class PodcastTrackRender{
 	
 	public function render(): string {
 		 return "<div>"
-            . "<h3>" . htmlspecialchars($this->piste->titre) . "</h3>"
-            . "<p>Auteur : " . htmlspecialchars($this->piste->getAuteur()) . "</p>"
-            . "<p>Date : " . htmlspecialchars($this->piste->getDate()) . "</p>"
-            . "<p>Chemin : " . htmlspecialchars($this->piste->chemin) . "</p>"
-            . "</div>";
+            . '<h3>' . $this->piste->titre . '</h3>'
+            . '<p>Auteur : '. $this->piste->getAuteur() . '</p>'
+            . '<p>Date : '. $this->piste->getDate() . '</p>'
+			. "<audio controls src=\"{$this->piste->chemin}\"></audio>"
+            . '<p>Chemin : ' . $this->piste->chemin . '</p>'
+            . '</div>';
 	}
 	
 }

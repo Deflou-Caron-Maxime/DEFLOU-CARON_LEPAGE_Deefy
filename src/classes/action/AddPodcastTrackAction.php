@@ -71,7 +71,7 @@ class AddPodcastTrackAction extends Action {
                 return $e->getMessage();
             }
 
-            $html = '<br><a href="?action=add-track">Ajouter encore une piste</a><br>';
+            $html = '<br><a href="?action=add-track"><img src="images/plus-icon.png" class="icon">Ajouter encore une piste</a><br>';
 
             $render = new rdr\AudioListRenderer($playlist);
             $_SESSION['playlist'] = serialize($playlist);

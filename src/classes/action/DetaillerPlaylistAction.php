@@ -30,7 +30,7 @@ class DetaillerPlaylistAction extends Action{
         } 
 
         $html .=  '<p><a href="?action=add-track">Ajouter une piste à cette playliste </a></p>';
-        $html .= '<p>Playlist :' . $playlistCourante->__get('nom') . ' </p><br>';
+        $html .= '<p class ="titre-playlist">Playlist : ' . $playlistCourante->__get('nom') . ' </p><br>';
         $renderPlaylist = new rdr\AudioListRenderer($playlistCourante);
         $html .= $renderPlaylist->render() . '<br>';
 

@@ -8,7 +8,8 @@ class AfficherPlaylistSessionAction extends Action{
     
     public function execute():string{
         if(empty($_SESSION['playlist'])){
-            return '<p>Aucune playlist enregistré dans votre session, ajoutez-en une !</p>';
+            return '<p>Aucune playlist enregistré dans votre session, ajoutez-en une en 
+            ajoutant une nouvelle playlist ou en cliquant sur une playlist existante </p>';
         }
 
     

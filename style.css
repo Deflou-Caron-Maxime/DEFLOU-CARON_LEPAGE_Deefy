@@ -1,0 +1,51 @@
+.barre-navigation{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:2em;
+    margin:1em;
+}
+
+.contenu a, .barre-navigation a{
+    display: inline-block;
+    padding: 0.5em;
+    margin: 0.5em;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.titre{
+    display:inline-block;
+    
+    justify-content:center;
+    border-width:0.5em;
+    border-radius:8px;
+    border:solid black;
+    padding:0.1em;
+    margin:0.3em;
+}
+
+.accueil{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.contenu{
+    margin:1em 1em;
+}
+
+.titre-playlist{
+    font-size:larger;
+    text-decoration:underline;
+}
+
+.icon{
+    height:1em;
+    width:1em;
+    margin-right:0.5em;
+}

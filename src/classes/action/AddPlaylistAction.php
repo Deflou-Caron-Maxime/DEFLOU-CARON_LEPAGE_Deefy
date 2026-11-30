@@ -20,7 +20,6 @@ class AddPlaylistAction extends Action {
                     HTML;
         } else {
             $nom = $_POST['nom'];
-            $nom = filter_var($nom, FILTER_SANITIZE_SPECIAL_CHARS);
             
             if ($nom === ''){
                 return 'Veuillez entrez un nom de playlist valide.';

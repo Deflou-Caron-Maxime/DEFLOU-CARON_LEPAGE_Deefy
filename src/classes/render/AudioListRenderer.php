@@ -11,8 +11,9 @@ class AudioListRenderer{
 	) {}
 	
 	public function render(): string {
+        $nomSafe = htmlspecialchars($this->playlist->__get("nom"), ENT_QUOTES, 'UTF-8');
+        $ch = '<p>Nom : ' . $nomSafe . '</p>';
 
-        $ch = 'Nom : ' . $this->playlist->__get("nom");
         foreach($this->playlist->__get('pistes') as $p){
            if ($p instanceof trk\PodcastTrack) {
                 $prender = new PodcastTrackRender($p);
@@ -22,7 +23,7 @@ class AudioListRenderer{
 
             }
 
-            $ch .= $prender->render() . '<br>';
+            $ch .= '<p>Piste : ' . $prender->render() . '</p><br>';
             
         }
         return $ch;

@@ -2,7 +2,7 @@
 
 namespace iutnc\deefy\action;
 
-use iutnc\deefy\render\AudiolistRenderer;
+use iutnc\deefy\render\AudioListRenderer;
 
 class AfficherPlaylistSessionAction extends Action{
     
@@ -14,7 +14,7 @@ class AfficherPlaylistSessionAction extends Action{
 
     
         $playlistCourante = unserialize($_SESSION['playlist']);
-        $render = new AudiolistRenderer($playlistCourante);
+        $render = new AudioListRenderer($playlistCourante);
         
         $html = $render->render();
         
